@@ -1,0 +1,155 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, sans-serif;
+    background-color:#fff8f5;
+    color:#333;
+    line-height:1.6;
+}
+
+/* NAVIGATION */
+nav{
+    background-color:#ff69b4;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffe4ec;
+}
+
+/* HEADINGS */
+h1{
+    text-align:center;
+    color:#d63384;
+    margin-top:25px;
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+h2{
+    color:#ff69b4;
+    margin:20px;
+    text-align:center;
+}
+
+h3,h4{
+    color:#d63384;
+    margin:20px;
+    text-align:center;
+}
+
+/* PARAGRAPHS */
+p{
+    width:80%;
+    margin:20px auto;
+    font-size:18px;
+    text-align:center;
+}
+
+/* IMAGES */
+img{
+    display:block;
+    margin:20px auto;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    max-width:90%;
+    height:auto;
+}
+
+/* ORDERED LIST */
+ol{
+    width:60%;
+    margin:20px auto;
+    font-size:18px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+ol li{
+    margin:10px 0;
+}
+
+/* FORM */
+form{
+    width:60%;
+    margin:20px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* LABELS */
+label{
+    display:block;
+    margin-top:15px;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#d63384;
+}
+
+/* INPUTS */
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+/* INPUT HOVER */
+input:hover{
+    border-color:#ff69b4;
+}
+
+/* FOOTER */
+footer{
+    background-color:#ff69b4;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    font-size:16px;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width:768px){
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    form,
+    ol,
+    p{
+        width:90%;
+    }
+
+    h1{
+        font-size:30px;
+    }
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align:center;
+}
